@@ -46,6 +46,8 @@ int main(int argc, char ** argv)
         return -1;
     }
 
+    std::cout << "Hello world\n";
+
     convert_fastq(config); // Call fastq to fasta converter.
 
     if (config.verbose) // If flag is set.
